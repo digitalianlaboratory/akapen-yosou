@@ -1,12 +1,12 @@
 {
-  "trained_at": "2026-11-22T21:38:18",
+  "trained_at": "2026-11-29T22:33:44",
   "train_range": [
     "2022-10-02",
-    "2026-09-23"
+    "2026-10-01"
   ],
   "test_range": [
-    "2026-10-01",
-    "2026-11-21"
+    "2026-10-02",
+    "2026-11-26"
   ],
   "focus_venue": "12",
   "train_pool": "all",
@@ -17,40 +17,40 @@
     "n_estimators": 500
   },
   "test": {
-    "races": 300,
-    "logloss": 1.1571184417895608,
-    "honmei_win": 0.5933333333333334,
-    "honmei_top3": 0.8666666666666667,
-    "honmei_tansho_roi": 0.8956666666666667,
-    "trifecta_top1": 0.12666666666666668,
-    "trifecta_top10": 0.49
+    "races": 348,
+    "logloss": 1.1407507752281345,
+    "honmei_win": 0.5919540229885057,
+    "honmei_top3": 0.867816091954023,
+    "honmei_tansho_roi": 0.8850574712643678,
+    "trifecta_top1": 0.10919540229885058,
+    "trifecta_top10": 0.49137931034482757
   },
   "test_without_pre_race": {
-    "races": 300,
-    "logloss": 1.1606169004311158,
-    "honmei_win": 0.5833333333333334,
-    "honmei_top3": 0.8633333333333333,
-    "honmei_tansho_roi": 0.857,
-    "trifecta_top1": 0.10333333333333333,
-    "trifecta_top10": 0.49666666666666665
+    "races": 348,
+    "logloss": 1.1536849871653114,
+    "honmei_win": 0.5919540229885057,
+    "honmei_top3": 0.8649425287356322,
+    "honmei_tansho_roi": 0.867816091954023,
+    "trifecta_top1": 0.10057471264367816,
+    "trifecta_top10": 0.5
   },
   "baseline_lane": {
-    "races": 300,
-    "logloss": 1.2545484945934329,
-    "honmei_win": 0.5966666666666667,
-    "honmei_top3": 0.85,
-    "honmei_tansho_roi": 0.9163333333333333,
-    "trifecta_top1": 0.08666666666666667,
-    "trifecta_top10": 0.41
+    "races": 348,
+    "logloss": 1.2531272615246427,
+    "honmei_win": 0.603448275862069,
+    "honmei_top3": 0.8419540229885057,
+    "honmei_tansho_roi": 0.9281609195402298,
+    "trifecta_top1": 0.08333333333333333,
+    "trifecta_top10": 0.40804597701149425
   },
   "baseline_nat_win": {
-    "races": 300,
-    "logloss": 1.696948938157772,
-    "honmei_win": 0.30666666666666664,
-    "honmei_top3": 0.7433333333333333,
-    "honmei_tansho_roi": 0.7646666666666667,
-    "trifecta_top1": 0.03666666666666667,
-    "trifecta_top10": 0.25333333333333335
+    "races": 348,
+    "logloss": 1.6980010490079778,
+    "honmei_win": 0.3045977011494253,
+    "honmei_top3": 0.7471264367816092,
+    "honmei_tansho_roi": 0.7686781609195402,
+    "trifecta_top1": 0.03735632183908046,
+    "trifecta_top10": 0.26436781609195403
   },
   "promoted": true
 }
