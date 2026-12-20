@@ -1,12 +1,12 @@
 {
-  "trained_at": "2026-12-14T06:11:01",
+  "trained_at": "2026-12-20T19:52:06",
   "train_range": [
     "2022-10-02",
-    "2026-10-15"
+    "2026-10-21"
   ],
   "test_range": [
-    "2026-10-19",
-    "2026-12-13"
+    "2026-10-22",
+    "2026-12-16"
   ],
   "focus_venue": "12",
   "train_pool": "all",
@@ -18,39 +18,39 @@
   },
   "test": {
     "races": 300,
-    "logloss": 1.1829929435957374,
-    "honmei_win": 0.5966666666666667,
-    "honmei_top3": 0.89,
-    "honmei_tansho_roi": 0.915,
-    "trifecta_top1": 0.09333333333333334,
+    "logloss": 1.1445198480697254,
+    "honmei_win": 0.61,
+    "honmei_top3": 0.88,
+    "honmei_tansho_roi": 0.8923333333333333,
+    "trifecta_top1": 0.11,
     "trifecta_top10": 0.51
   },
   "test_without_pre_race": {
     "races": 300,
-    "logloss": 1.2015048204270788,
-    "honmei_win": 0.5933333333333334,
+    "logloss": 1.154870338034842,
+    "honmei_win": 0.62,
     "honmei_top3": 0.88,
-    "honmei_tansho_roi": 0.882,
-    "trifecta_top1": 0.10333333333333333,
-    "trifecta_top10": 0.5133333333333333
+    "honmei_tansho_roi": 0.9123333333333333,
+    "trifecta_top1": 0.1,
+    "trifecta_top10": 0.53
   },
   "baseline_lane": {
     "races": 300,
-    "logloss": 1.2635392950895035,
-    "honmei_win": 0.6033333333333334,
-    "honmei_top3": 0.86,
-    "honmei_tansho_roi": 0.9443333333333334,
-    "trifecta_top1": 0.09,
-    "trifecta_top10": 0.4166666666666667
+    "logloss": 1.2140976142631976,
+    "honmei_win": 0.63,
+    "honmei_top3": 0.8566666666666667,
+    "honmei_tansho_roi": 0.9583333333333334,
+    "trifecta_top1": 0.08666666666666667,
+    "trifecta_top10": 0.45
   },
   "baseline_nat_win": {
     "races": 300,
-    "logloss": 1.7578689087835846,
-    "honmei_win": 0.29,
-    "honmei_top3": 0.7366666666666667,
-    "honmei_tansho_roi": 0.7643333333333333,
-    "trifecta_top1": 0.03666666666666667,
-    "trifecta_top10": 0.2633333333333333
+    "logloss": 1.7530669288106349,
+    "honmei_win": 0.2866666666666667,
+    "honmei_top3": 0.7333333333333333,
+    "honmei_tansho_roi": 0.7823333333333333,
+    "trifecta_top1": 0.03,
+    "trifecta_top10": 0.26666666666666666
   },
   "promoted": true
 }
